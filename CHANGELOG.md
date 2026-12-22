@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v2.3.20](https://github.com/hibbitts-design/docsify-open-course-starter-kit-local/releases/tag/v2.3.20)
-### XX/XX/2026
+### 12/22/2026
 
 **Bugfix:**
 * With a cover page and no navbar, Get started goes right to the first heading
