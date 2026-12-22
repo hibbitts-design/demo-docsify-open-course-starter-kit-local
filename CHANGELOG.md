@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.22](https://github.com/hibbitts-design/docsify-open-course-starter-kit-local/releases/tag/v2.3.22)
+### XX/XX/2027
+
+**Improved:**
+* Links between pages also work when viewed on GitHub or Codeberg
+
 ## [v2.3.21](https://github.com/hibbitts-design/docsify-open-course-starter-kit-local/releases/tag/v2.3.21)
 ### 12/22/2026
 
